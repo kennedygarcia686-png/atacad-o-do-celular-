@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Atacadão do Celular</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:#FFD000;
+color:black;
+padding:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+}
+
+.subtitulo{
+text-align:center;
+padding:20px;
+font-size:18px;
+color:#ddd;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.servicos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;
+border:2px solid #FFD000;
+border-radius:10px;
+padding:20px;
+text-align:center;
+transition:0.3s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:scale(1.05);
+background:#FFD000;
+color:black;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+#resultado{
+margin-top:30px;
+padding:20px;
+border-radius:10px;
+background:#000;
+border:1px solid #FFD000;
+font-size:18px;
+text-align:center;
+}
+
+.localizacao{
+margin-top:40px;
+padding:20px;
+background:#1a1a1a;
+border:2px solid #FFD000;
+border-radius:10px;
+text-align:center;
+}
+
+footer{
+margin-top:40px;
+text-align:center;
+padding:20px;
+color:#aaa;
+}
+
+.whatsapp-box{
+position:fixed;
+bottom:20px;
+right:20px;
+text-align:center;
+}
+
+.whatsapp{
+display:block;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+}
+
+.whatsapp-text{
+margin-top:5px;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+📱 Atacadão do Celular
+</header>
+
+<div class="subtitulo">
+Assistência técnica especializada em celulares
+</div>
+
+<div class="container">
+
+<div class="servicos">
+
+<div class="card" onclick="mostrar('Troca de tela rápida com peças de qualidade e garantia.')">
+<h3>📱 Troca de Tela</h3>
+<p>Display quebrado ou trincado</p>
+</div>
+
+<div class="card" onclick="mostrar('Troca de bateria para melhorar a duração do celular.')">
+<h3>🔋 Bateria</h3>
+<p>Celular descarregando rápido</p>
+</div>
+
+<div class="card" onclick="mostrar('Conserto ou troca do conector de carregamento.')">
+<h3>🔌 Conector</h3>
+<p>Problemas para carregar</p>
+</div>
+
+<div class="card" onclick="mostrar('Reparo de botões power e volume.')">
+<h3>🎛 Botões</h3>
+<p>Botões que não funcionam</p>
+</div>
+
+<div class="card" onclick="mostrar('Limpeza interna e manutenção completa do aparelho.')">
+<h3>🧹 Limpeza</h3>
+<p>Manutenção preventiva</p>
+</div>
+
+</div>
+
+<div id="resultado">
+Clique em um serviço para ver a descrição
+</div>
+
+<div class="localizacao">
+
+<h2>📍 Nossa Localização</h2>
+
+<p>
+Rua São Francisco de Assis<br>
+Bairro Vila Bela<br>
+Em frente à Praça da Integração<br>
+Sorriso - MT
+</p>
+
+<br>
+
+<iframe 
+src="https://maps.google.com/maps?q=Rua%20São%20Francisco%20de%20Assis%20Vila%20Bela%20Sorriso%20MT&t=&z=15&ie=UTF8&iwloc=&output=embed"
+width="100%" 
+height="300"
+style="border:0;border-radius:10px;">
+</iframe>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Atacadão do Celular
+</footer>
+
+<div class="whatsapp-box">
+
+<a class="whatsapp" href="https://wa.me/5565993454558" target="_blank">
+WhatsApp
+</a>
+
+<div class="whatsapp-text">
+Fale com o Vitor!
+</div>
+
+</div>
+
+<script>
+
+function mostrar(texto){
+document.getElementById("resultado").innerHTML = texto;
+}
+
+</script>
+
+</body>
+</html>
